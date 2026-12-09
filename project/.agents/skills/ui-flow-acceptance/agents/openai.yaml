@@ -1,0 +1,4 @@
+interface:
+  display_name: "界面与流程验收"
+  short_description: "对齐界面与业务流程，按改动范围做浏览器对照与回归验收"
+  default_prompt: "用 $ui-flow-acceptance 复验本次改动，给出界面差异和实际操作结果。"

@@ -10,6 +10,7 @@
 | [define-api](define-api/SKILL.md) | 明确接口和后端边界 |
 | [plan-and-implement](plan-and-implement/SKILL.md) | 拆片、设计测试、实现 |
 | [verify-ui](verify-ui/SKILL.md) | 第5步内对照固定设计、成对截图、差异修复与复验 |
+| [ui-flow-acceptance](ui-flow-acceptance/SKILL.md) | 对照 DOM、无障碍树和截图，并复验关键流程与角色交接 |
 | [verify-delivery](verify-delivery/SKILL.md) | 测试环境验证修复，私聊用户验收并等待确认 |
 | [release-staging](release-staging/SKILL.md) | 发布已确认版本到staging并验证 |
 | [refresh-design](refresh-design/SKILL.md) | 上线后更新设计底稿 |
